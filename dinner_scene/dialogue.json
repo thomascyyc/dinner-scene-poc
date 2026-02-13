@@ -1,0 +1,122 @@
+{
+  "node_1": {
+    "scene_context": "A small Italian place on the corner. You got here first for once. The bread basket is already cold. She sits down without taking off her coat.",
+    "partner_dialogue": "I called you three times during the recital. Emma kept looking at the door.",
+    "choices": [
+      {
+        "label": "\"I know. I'm sorry. The meeting ran over but I should have left.\"",
+        "response_text": "You set your phone face-down on the table. \"I know. I'm sorry. The meeting ran over but I should have left. I heard she played beautifully.\"",
+        "loyalty_delta": 10,
+        "ambition_delta": -5,
+        "next_node": "node_2a"
+      },
+      {
+        "label": "\"The Whitfield deal closed today. It's the one I told you about.\"",
+        "response_text": "You reach for your water glass. \"The Whitfield deal closed today. It's the one I've been working toward for months. I thought you'd understand why I couldn't just walk out.\"",
+        "loyalty_delta": -5,
+        "ambition_delta": 10,
+        "next_node": "node_2b"
+      }
+    ]
+  },
+  "node_2a": {
+    "scene_context": "She unbuttons her coat slowly. The waiter approaches but she waves him off without looking.",
+    "partner_dialogue": "You've said that before. After the parent-teacher night. After her birthday dinner. At what point does 'I should have left' become something you actually do?",
+    "choices": [
+      {
+        "label": "\"You're right. I need to set a hard line with work. No more exceptions.\"",
+        "response_text": "You lean forward. \"You're right. And I'm not going to promise this time \u2014 I'm going to show you. I'll talk to David tomorrow about protecting my evenings. No more exceptions.\"",
+        "loyalty_delta": 12,
+        "ambition_delta": -3,
+        "next_node": "node_3"
+      },
+      {
+        "label": "\"It's not that simple. This promotion changes things for all of us.\"",
+        "response_text": "You press your lips together. \"It's not that simple. This promotion changes things for all of us. The money, the stability \u2014 I'm doing this for our family too, even if it doesn't feel that way right now.\"",
+        "loyalty_delta": -3,
+        "ambition_delta": 8,
+        "next_node": "node_3"
+      }
+    ]
+  },
+  "node_2b": {
+    "scene_context": "She stares at you for a long moment. Then she picks up her menu, opens it, and sets it back down without reading it.",
+    "partner_dialogue": "I do understand. That's the part that scares me. I understand exactly where this is going, and you're the only one who won't say it out loud.",
+    "choices": [
+      {
+        "label": "\"What do you mean, 'where this is going'? Talk to me.\"",
+        "response_text": "You put down your glass. \"What do you mean, 'where this is going'? I'm right here. I showed up tonight. Talk to me \u2014 don't just decide what I'm thinking.\"",
+        "loyalty_delta": 8,
+        "ambition_delta": -3,
+        "next_node": "node_3"
+      },
+      {
+        "label": "\"I don't think wanting more for myself makes me the bad guy here.\"",
+        "response_text": "You meet her eyes. \"I don't think wanting more for myself makes me the bad guy here. People grow. Careers take off. That doesn't mean I'm leaving \u2014 it means I'm building.\"",
+        "loyalty_delta": -5,
+        "ambition_delta": 12,
+        "next_node": "node_3"
+      }
+    ]
+  },
+  "node_3": {
+    "scene_context": "The waiter clears the plates. Neither of you ordered dessert. She folds her napkin carefully, the way she does when she's choosing her words.",
+    "partner_dialogue": "I need to ask you something and I need you to be honest. Not strategic. Honest. Do you still want this \u2014 us, this life \u2014 or are you just keeping it running while you build something else?",
+    "choices": [
+      {
+        "label": "\"I want this. I want you. I just don't know how to do both yet.\"",
+        "response_text": "You look at her directly. \"I want this. I want you. I just don't know how to do both right now, and I'm scared that admitting that means I've already failed at one of them.\"",
+        "loyalty_delta": 12,
+        "ambition_delta": -3,
+        "next_node": "node_4a"
+      },
+      {
+        "label": "\"If I stop now, I'll spend the rest of my life wondering.\"",
+        "response_text": "You press your thumb into the edge of the table. \"I think if I stop now, I'll spend the rest of my life wondering what I could have been. And I don't think that version of me is good for anyone either.\"",
+        "loyalty_delta": -3,
+        "ambition_delta": 12,
+        "next_node": "node_4b"
+      }
+    ]
+  },
+  "node_4a": {
+    "scene_context": "Something shifts in her face. Not forgiveness exactly \u2014 more like a door left open instead of locked. She reaches across the table and touches the edge of your hand.",
+    "partner_dialogue": "Then what changes? Specifically. Because I can't keep being the person who waits and hopes. I need to know what tomorrow actually looks like.",
+    "choices": [
+      {
+        "label": "\"I'll be home by six on weekdays. And Saturdays are ours. Non-negotiable.\"",
+        "response_text": "You turn your hand over and hold hers. \"I'll be home by six on weekdays. Saturdays are ours \u2014 non-negotiable. I know words are cheap right now, so hold me to it. If I slip, call me on it.\"",
+        "loyalty_delta": 10,
+        "ambition_delta": -5,
+        "next_node": "ending"
+      },
+      {
+        "label": "\"Let me get through this quarter. Then we'll figure it out together.\"",
+        "response_text": "You squeeze her hand. \"Let me get through this quarter. The worst of it will be over by April, and then we sit down and restructure everything. I mean it \u2014 we'll figure it out together.\"",
+        "loyalty_delta": -5,
+        "ambition_delta": 10,
+        "next_node": "ending"
+      }
+    ]
+  },
+  "node_4b": {
+    "scene_context": "She pulls her hand back from the table. Not sharply \u2014 slowly, like she's been expecting this. The restaurant noise fills the silence between you.",
+    "partner_dialogue": "I'm not going to compete with your ambition. I never signed up for that race. I just need to know \u2014 where does that leave me and Emma?",
+    "choices": [
+      {
+        "label": "\"You're not competing with anything. You're the reason any of this matters.\"",
+        "response_text": "You lean forward. \"You're not competing with anything. You and Emma are the reason any of this matters. Without you two, I'm just a person in a suit chasing numbers. I need you to know that.\"",
+        "loyalty_delta": 8,
+        "ambition_delta": -3,
+        "next_node": "ending"
+      },
+      {
+        "label": "\"I think we need to be honest that this is going to look different for a while.\"",
+        "response_text": "You look at the table. \"I think we need to be honest with each other. The next year or two are going to look different. I'm not leaving \u2014 but I can't promise I'll be present the way you need me to be. Not yet.\"",
+        "loyalty_delta": -3,
+        "ambition_delta": 10,
+        "next_node": "ending"
+      }
+    ]
+  }
+}

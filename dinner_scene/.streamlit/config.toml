@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#d4af37"
+backgroundColor = "#1a1a1a"
+secondaryBackgroundColor = "#2d2d2d"
+textColor = "#ffffff"
+
+[server]
+headless = true
+enableCORS = false
